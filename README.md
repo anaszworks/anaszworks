@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**anaszworks/anaszworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Anas.
 
-Here are some ideas to get you started:
+**Product Designer · Design & Technology**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like designing things and figuring out how to build them.
+
+My work ranges from visual identities to digital products and websites. I enjoy getting into the details, experimenting with ideas, and bringing them to life.
+
+### Tools I work with
+
+Figma · Adobe Creative Suite · Framer  
+HTML · CSS · JavaScript · React
